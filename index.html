@@ -16,5 +16,5 @@
 <section lang="en"><h2>About</h2><p>This repository is intended to distribute French occupational disease tables and regulatory updates for OmniMP. Once synchronized, the data is stored locally and remains available offline.</p><p>OmniMP is an independent reference application, not an official publication of the French authorities. Applicable legal texts remain authoritative.</p></section>
 <footer>OmniMP · <a href="https://github.com/laurperrin-apps/OmniMP-data">GitHub</a></footer>
 </main><script>
-(async()=>{try{const response=await fetch('./manifest.json',{cache:'no-cache'});if(!response.ok)return;const manifest=await response.json();if(typeof manifest.dataVersion==='string'&&manifest.dataVersion.length<=80){document.getElementById('version').textContent=manifest.dataVersion;}}catch{ /* Initial deployment or unavailable manifest. */ }})();
+(async()=>{try{const response=await fetch('./manifest.json',{cache:'no-cache'});if(!response.ok)return;const manifest=await response.json();if(typeof manifest.version==='string'&&manifest.version.length<=80){document.getElementById('version').textContent=manifest.version;}}catch{ /* Initial deployment or unavailable manifest. */ }})();
 </script></body></html>
