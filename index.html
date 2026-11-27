@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Serveur de distribution des données réglementaires de l'application OmniMP.">
+<title>OmniMP-data</title>
+<style>
+:root{color-scheme:light dark;--bg:#f2f7f4;--panel:#fff;--ink:#18332a;--muted:#52675e;--accent:#176344;--line:#dce8e1} @media(prefers-color-scheme:dark){:root{--bg:#101b16;--panel:#192a21;--ink:#e5f2e9;--muted:#a9c0b1;--accent:#85d7ab;--line:#30483a}} *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:760px;margin:0 auto;padding:48px 20px}header{text-align:center;margin-bottom:30px}.logo{display:inline-grid;place-items:center;background:var(--accent);color:var(--bg);width:72px;height:72px;border-radius:20px}h1{font-size:36px;letter-spacing:-1px;margin:12px 0 0;color:var(--accent)}h2{font-size:19px;margin-top:0}p{margin:8px 0;color:var(--muted)}section{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;margin:16px 0}dl{margin:0}dl div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid var(--line)}dl div:last-child{border:0}dt{color:var(--muted)}dd{margin:0;text-align:right;font-weight:600;overflow-wrap:anywhere}footer{text-align:center;color:var(--muted);font-size:13px;margin-top:28px}a{color:var(--accent)}
+</style>
+</head>
+<body><main>
+<header><div class="logo" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><ellipse cx="20" cy="9" rx="15" ry="6"/><path d="M5 9v22c0 8 30 8 30 0V9M5 20c0 8 30 8 30 0"/></svg></div><h1>OmniMP-data</h1><p>Serveur de distribution des données réglementaires</p><p lang="en">Regulatory data distribution server</p></header>
+<section><h2>État du serveur / Server status</h2><dl><div><dt>Application</dt><dd>OmniMP</dd></div><div><dt>Distribution</dt><dd>HTTPS</dd></div><div><dt>Base / Dataset</dt><dd id="version">En préparation / In preparation</dd></div></dl></section>
+<section><h2>À propos</h2><p>Ce dépôt est destiné à la distribution des tableaux français de maladies professionnelles et des informations de veille réglementaire de l’application OmniMP. Une fois synchronisées, les données sont conservées localement et restent consultables hors connexion.</p><p>OmniMP est une application documentaire indépendante et ne constitue pas une publication officielle des autorités françaises. Les textes réglementaires en vigueur font référence.</p></section>
+<section lang="en"><h2>About</h2><p>This repository is intended to distribute French occupational disease tables and regulatory updates for OmniMP. Once synchronized, the data is stored locally and remains available offline.</p><p>OmniMP is an independent reference application, not an official publication of the French authorities. Applicable legal texts remain authoritative.</p></section>
+<footer>OmniMP · <a href="https://github.com/laurperrin-apps/OmniMP-data">GitHub</a></footer>
+</main><script>
+(async()=>{try{const response=await fetch('./manifest.json',{cache:'no-cache'});if(!response.ok)return;const manifest=await response.json();if(typeof manifest.dataVersion==='string'&&manifest.dataVersion.length<=80){document.getElementById('version').textContent=manifest.dataVersion;}}catch{ /* Initial deployment or unavailable manifest. */ }})();
+</script></body></html>
